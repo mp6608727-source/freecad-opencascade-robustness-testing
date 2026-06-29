@@ -1,0 +1,24 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Temporary files
+*.tmp
+*.bak
+~$*
+
+# Editor files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Large generated outputs
+results/exports/
+results/logs/
+
+# FreeCAD backup files
+*.FCStd1
+*.brep
+*.FCBak

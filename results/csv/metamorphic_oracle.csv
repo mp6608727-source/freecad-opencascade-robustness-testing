@@ -1,0 +1,7 @@
+﻿module,case_id,relation_type,volume_error,area_error,tolerance,is_valid,status,error_message
+metamorphic_oracle,pair_0_translation_invariant,rigid_translation_volume_area_invariant,0.0,0.0,1e-06,True,PASS,
+metamorphic_oracle,pair_0_rotation_invariant,rigid_rotation_volume_area_invariant,2.2737367544323206e-16,0.0,1e-06,True,PASS,
+metamorphic_oracle,pair_0_fuse_commutative,A_fuse_B_equals_B_fuse_A,0.0,0.0,1e-06,True,PASS,
+metamorphic_oracle,pair_0_common_commutative,A_common_B_equals_B_common_A,0.0,0.0,1e-06,True,PASS,
+metamorphic_oracle,pair_0_fuse_common_volume_identity,V_fuse_plus_V_common_equals_V_A_plus_V_B,2.273736754432321e-16,,1e-06,True,PASS,
+metamorphic_oracle,pair_0_cut_common_volume_identity,V_cut_plus_V_common_equals_V_A,2.273736754432321e-16,,1e-06,True,PASS,

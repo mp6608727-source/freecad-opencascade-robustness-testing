@@ -1,0 +1,6 @@
+﻿module,case_id,operation,path_a,path_b,volume_error,area_error,face_count_diff,edge_count_diff,is_valid_a,is_valid_b,runtime_a,runtime_b,status,error_message
+differential_paths,direct_fuse_vs_step_before_fuse,fuse,direct boolean,STEP round-trip operands then boolean,0.0,1.212013195326397e-16,0,0,True,True,0.004393000002892222,0.06687509999756003,PASS,
+differential_paths,rotate_before_fuse_vs_rotate_after_fuse,fuse,rotate operands then fuse,fuse then rotate result,1.321939973507163e-16,0.0,0,0,True,True,0.005146700001205318,0.00340620000497438,PASS,
+differential_paths,rotate_before_cut_vs_rotate_after_cut,cut,rotate operands then cut,cut then rotate result,0.0,0.0,0,0,True,True,0.0038717999996151775,0.0031898000015644357,PASS,
+differential_paths,fuse_A_B_vs_B_A,fuse,A fuse B,B fuse A,0.0,0.0,0,0,True,True,0.0031106000024010427,0.0029080000022077,PASS,
+differential_paths,common_A_B_vs_B_A,common,A common B,B common A,0.0,0.0,0,0,True,True,0.0034161000003223307,0.002595999998447951,PASS,

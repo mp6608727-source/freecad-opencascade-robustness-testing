@@ -1,0 +1,20 @@
+{
+  "area": 1165.1983321670568,
+  "base_model": "box_20_12_8",
+  "bbox": "-23.9545106,-24.3358067,-26.9948603,43.9545106,35.2030182,34.3024973",
+  "case_id": "fillet_radius_5_1",
+  "edge_count": 72,
+  "error_message": "",
+  "face_count": 26,
+  "feature_type": "fillet",
+  "is_valid": false,
+  "module": "feature_robustness",
+  "operation": "box.makeFillet(radius, all_edges)",
+  "parameter_name": "radius",
+  "parameter_value": 5.1,
+  "runtime": 0.02207320000161417,
+  "status": "FAIL",
+  "success": true,
+  "vertex_count": 40,
+  "volume": 2585.633724994213
+}

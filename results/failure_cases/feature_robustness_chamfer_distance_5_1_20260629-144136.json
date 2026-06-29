@@ -1,0 +1,20 @@
+{
+  "area": "",
+  "base_model": "box_20_12_8",
+  "bbox": "",
+  "case_id": "chamfer_distance_5_1",
+  "edge_count": "",
+  "error_message": "OCCError('class StdFail_NotDone BRep_API: command not done')",
+  "face_count": "",
+  "feature_type": "chamfer",
+  "is_valid": false,
+  "module": "feature_robustness",
+  "operation": "box.makeChamfer(distance, all_edges)",
+  "parameter_name": "distance",
+  "parameter_value": 5.1,
+  "runtime": 0.00385919999826001,
+  "status": "CRASH",
+  "success": false,
+  "vertex_count": "",
+  "volume": ""
+}
